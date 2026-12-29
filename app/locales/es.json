@@ -1,0 +1,253 @@
+{
+  "nav": {
+    "brand": "nabigudi",
+    "brandHomeAria": "nabigudi, inicio",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "contact": "Contacto"
+  },
+  "home": {
+    "headline": "¡Hola! Soy Nabila.\nConstruyo interfaces claras y rápidas.",
+    "subtitle": "Soy Senior React/Next.js Frontend Engineer con más de 11 años navegando por el código y el UX.",
+    "photoAlt": "Retrato de Nabila Gudiño Ochoa",
+    "downloadCv": "Descargar CV",
+    "writeMe": "Escribime",
+    "status": {
+      "title": "Hoy estoy trabajando en",
+      "roleCompany": "Bowery",
+      "roleSuffix": "como Senior React Frontend Engineer",
+      "languagesPrefix": "Hablando",
+      "languagesHighlight": "Inglés C1",
+      "languagesSuffix": "y Español Nativo",
+      "availability": "Abierta a propuestas"
+    },
+    "hiring": {
+      "title": "Si buscás contratar",
+      "lookingForLabel": "Busco",
+      "role": "Senior React Frontend Engineer",
+      "modalityLabel": "Modalidad",
+      "modality": "Remoto, contractor. Desde Córdoba, Argentina",
+      "timeLabel": "Horario y disponibilidad",
+      "time": "UTC−3 (flexible ±3 horas) · Full-time/Part-time",
+      "stackLabel": "Stack",
+      "stack": "React, Next.js, TypeScript, React Native, Tailwind, design systems"
+    },
+    "explore": {
+      "title": "Conocé más de mí",
+      "cards": [
+        {
+          "key": "experience",
+          "title": "Experiencia",
+          "description": "Dónde trabajé, qué resolví y con qué resultados.",
+          "hint": "Bowery, Denode y más",
+          "cta": "Ver experiencia"
+        },
+        {
+          "key": "projects",
+          "title": "Proyectos",
+          "description": "Productos, comunidad y diseño.",
+          "hint": "Shaina, BeerJS, Potato Gifts",
+          "cta": "Ver proyectos"
+        },
+        {
+          "key": "education",
+          "title": "Formación",
+          "description": "Mi carrera, UX/UI e idiomas.",
+          "hint": "Ingeniería de software, Acámica",
+          "cta": "Ver formación"
+        },
+        {
+          "key": "about",
+          "title": "Sobre mí",
+          "description": "Cómo trabajo y qué hago fuera del código.",
+          "hint": "Baile, foto, dibujo",
+          "cta": "Ver sobre mí"
+        }
+      ]
+    }
+  },
+  "education": {
+    "title": "Formación",
+    "description": "Ingeniería de software, formación en UX/UI e idiomas para el trabajo remoto.",
+    "items": [
+      {
+        "title": "Ingeniería en Informática",
+        "institution": "Universidad Nacional de la Defensa, Argentina",
+        "period": "Carrera de Grado - 2009 a 2016"
+      },
+      {
+        "title": "UX/UI Design",
+        "institution": "Acámica",
+        "period": "2018"
+      }
+    ]
+  },
+  "about": {
+    "title": "Sobre mí",
+    "paragraphs": [
+      "Soy Senior Frontend Engineer con más de 11 años construyendo y escalando interfaces web, especializada en React y TypeScript. Me enfoco en arquitectura orientada a componentes, rendimiento, accesibilidad y el puente entre diseño e ingeniería.",
+      "Trabajé en equipos internacionales 100% remotos en salud, retail, SaaS y medios — muchas veces liderando flujos complejos, design systems y estándares frontend. Me gusta colaborar con producto, diseño y backend para transformar necesidades reales en soluciones escalables.",
+      "Más allá del código, soy curiosa, tranquila y siempre mejorando mi craft problema a problema. Me apasiona el diseño UX/UI, la fotografía, el dibujo y el baile — y me gusta ser el nexo entre developers y diseñadores cuando hace falta alguien que hable ambos idiomas.",
+      "Mi objetivo es crear interfaces que acompañen al usuario, resuelvan problemas con claridad y sigan siendo mantenibles a medida que el producto crece."
+    ]
+  },
+  "experience": {
+    "title": "Experiencia",
+    "description": "Roles seleccionados en consultoras, producto y delivery para clientes — desde Knockout.js hasta liderar arquitectura frontend con React, Next.js y design systems.",
+    "stackLabel": "Stack",
+    "items": [
+      {
+        "role": "Senior React/Next.js Frontend Engineer",
+        "company": "Bowery",
+        "period": "Mar 2026 – Actualidad",
+        "location": "Remoto · Argentina",
+        "stack": "React, Next.js, TypeScript, Tailwind CSS, Storybook, Jest, React Testing Library, SCSS",
+        "highlights": [
+          "Ejecución frontend de punta a punta de páginas nuevas y rediseños visuales con React, Next.js, TypeScript y Tailwind CSS.",
+          "Construcción y expansión de biblioteca de componentes y design system documentado en Storybook.",
+          "Uso de flujos asistidos por IA para acelerar entregas sin perder convenciones ni calidad."
+        ]
+      },
+      {
+        "role": "Senior React Frontend Engineer",
+        "company": "Denode",
+        "period": "Sep 2023 – Nov 2026",
+        "location": "Remoto",
+        "stack": "React, TypeScript, REST APIs, Azure, Jest, React Testing Library",
+        "highlights": [
+          "Arquitectura del frontend de una plataforma logística interna, reduciendo tiempos de búsqueda y transferencia ~40%.",
+          "Estandarización de patrones de componentes en varios productos, acelerando entregas ~60%.",
+          "Estándares de accesibilidad y testing orientados a WCAG AA en equipos distribuidos."
+        ]
+      },
+      {
+        "role": "Senior React Frontend Engineer",
+        "company": "Foxbox Digital",
+        "period": "Mar 2021 – Sep 2023",
+        "location": "Remoto",
+        "stack": "React, TypeScript, Redux Toolkit, Jest, React Testing Library",
+        "highlights": [
+          "Flujos de salud con foco en accesibilidad, mejorando completitud de formularios ~70%.",
+          "Modularización de Redux Toolkit en slices por feature, reduciendo tiempo de desarrollo ~40%.",
+          "Dashboards y experiencias POS en tiempo real para retail y medios."
+        ]
+      },
+      {
+        "role": "Frontend Engineer",
+        "company": "Making Sense",
+        "period": "Ene 2020 – Mar 2021",
+        "location": "Remoto",
+        "stack": "React, React Native, TypeScript, Storybook",
+        "highlights": [
+          "Design system compartido en React y TypeScript con Storybook, reduciendo retrabajo de UI.",
+          "Componentes accessibility-first en productos legales y de fidelización.",
+          "Puente entre diseño y frontend en interfaces complejas."
+        ]
+      },
+      {
+        "role": "Frontend Engineer",
+        "company": "Darwoft",
+        "period": "Oct 2018 – Ene 2020",
+        "location": "Córdoba, Argentina",
+        "stack": "React, TypeScript, REST APIs",
+        "highlights": [
+          "Modernización de plataformas universitarias y proyectos para clientes con React y TypeScript.",
+          "Alineación de UX con restricciones de APIs y backends legacy."
+        ]
+      },
+      {
+        "role": "Frontend Developer",
+        "company": "SmartFran",
+        "period": "Feb 2017 – Sep 2018",
+        "location": "Córdoba, Argentina",
+        "stack": "KnockoutJS, Sass, JavaScript",
+        "highlights": [
+          "Desarrollo de experiencias Club Grido en web y mobile.",
+          "Colaboración con producto y diseño externo en fidelización y franquicias."
+        ]
+      },
+      {
+        "role": "Junior Frontend Developer",
+        "company": "SOOFT Technology",
+        "period": "Nov 2015 – Ene 2017",
+        "location": "Córdoba, Argentina",
+        "stack": "JavaScript, HTML, CSS",
+        "highlights": [
+          "Sitios para clientes con JavaScript, HTML y CSS.",
+          "Proyectos para sector público e industria agropecuaria."
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Proyectos",
+    "description": "Mezcla de productos publicados, experimentos y trabajo de diseño — una selección con foco en desarrollo.",
+    "items": [
+      {
+        "name": "Shaina ChatBot",
+        "type": "desarrollo",
+        "date": "Ene 2024",
+        "stack": "Next.js, OpenAI",
+        "summary": "Chatbot con OpenAI para responder preguntas en una interfaz web enfocada.",
+        "url": "https://github.com/nabigudi/shaina-ai-chat-app"
+      },
+      {
+        "name": "SWAW",
+        "type": "desarrollo",
+        "date": "Ene 2021",
+        "stack": "React, Sass",
+        "summary": "Star Wars Animated Worlds — wiki de planetas con secciones visuales.",
+        "url": "https://gitlab.com/nabi.gudi/swaw"
+      },
+      {
+        "name": "Potato Gifts",
+        "type": "desarrollo",
+        "date": "May 2019",
+        "stack": "React, Sass, Axios",
+        "summary": "App de fidelización donde los usuarios canjean productos con puntos.",
+        "url": "https://gitlab.com/nabi.gudi/potato-gifts"
+      },
+      {
+        "name": "Club Grido",
+        "type": "desarrollo",
+        "date": "Nov 2019",
+        "stack": "KnockoutJS, Sass",
+        "summary": "Plataforma de fidelización Grido — beneficios, mapas y flujos responsive.",
+        "url": "https://www.clubgrido.com.ar/"
+      },
+      {
+        "name": "Tanaloa",
+        "type": "diseño web",
+        "date": "Jul 2019",
+        "stack": "Adobe XD, Illustrator",
+        "summary": "Concepto de app para ayudar a mujeres a encontrar roommates de forma más segura.",
+        "url": "https://www.behance.net/gallery/82915621/Tanaloa-Find-your-roomie-in-a-safe-and-fun-way"
+      },
+      {
+        "name": "BeerJS Córdoba",
+        "type": "branding",
+        "date": "Abr 2020",
+        "stack": "Adobe XD, Illustrator",
+        "summary": "Refresh de branding para BeerJS Córdoba con identidad más local y personal.",
+        "url": ""
+      }
+    ],
+    "viewProject": "Ver proyecto"
+  },
+  "contact": {
+    "title": "Contacto",
+    "intro": "Me interesan oportunidades freelance y por contrato — especialmente proyectos ambiciosos o de gran escala. Si tenés otra consulta, escribime por email o LinkedIn.",
+    "name": "Nabila Gudiño Ochoa",
+    "location": "Córdoba, Argentina",
+    "email": "nabi.gudi@gmail.com",
+    "linkedinLabel": "LinkedIn",
+    "linkedinUrl": "https://www.linkedin.com/in/nabila-gudino-ochoa/",
+    "githubLabel": "GitHub",
+    "githubUrl": "https://github.com/nabigudi",
+    "emailCta": "Enviar email"
+  }
+}
