@@ -5,12 +5,14 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card'
+import { lang } from 'next/root-params'
 import { Link } from '@/components/ui/link'
 import { getLocale } from '../locales'
 import { PageHeading, PageShell } from '../page-shell'
 
 export default async function ProjectsPage() {
   const dict = await getLocale()
+  const locale = await lang()
 
   return (
     <PageShell>
@@ -20,7 +22,7 @@ export default async function ProjectsPage() {
       />
       <ul className="grid gap-6 sm:grid-cols-2">
         {dict.projects.items.map((project) => (
-          <li key={project.name}>
+          <li key={project.slug}>
             <Card className="h-full border border-border shadow-none">
               <CardHeader>
                 <div className="flex items-start justify-between gap-3">
@@ -39,16 +41,12 @@ export default async function ProjectsPage() {
                 <p className="text-sm leading-6 text-muted-foreground">
                   {project.summary}
                 </p>
-                {project.url ? (
-                  <Link
-                    href={project.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-4"
-                  >
-                    {dict.projects.viewProject}
-                  </Link>
-                ) : null}
+                <Link
+                  href={`/${locale}/projects/${project.slug}`}
+                  className="mt-4"
+                >
+                  {dict.projects.viewProject}
+                </Link>
               </CardContent>
             </Card>
           </li>

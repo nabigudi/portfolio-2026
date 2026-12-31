@@ -1,6 +1,5 @@
 {
   "nav": {
-    "brand": "nabigudi",
     "brandHomeAria": "nabigudi, home",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
@@ -18,7 +17,6 @@
     "writeMe": "Write me",
     "status": {
       "title": "Right now I'm working at",
-      "roleCompany": "Bowery",
       "roleSuffix": "as Senior React Frontend Engineer",
       "languagesPrefix": "Speaking",
       "languagesHighlight": "English C1",
@@ -28,40 +26,38 @@
     "hiring": {
       "title": "If you're looking to hire",
       "lookingForLabel": "Looking for",
-      "role": "Senior React Frontend Engineer",
       "modalityLabel": "Modality",
       "modality": "Remote, contractor. From Córdoba, Argentina",
       "timeLabel": "Time Zone & Availability",
       "time": "UTC−3 (flexible ±3 hours) · Full-time/Part-time",
-      "stackLabel": "Stack",
-      "stack": "React, Next.js, TypeScript, React Native, Tailwind, design systems"
+      "stackLabel": "Stack"
     },
     "explore": {
       "title": "Learn more about me",
       "cards": [
         {
-          "key": "experience",
+          "slug": "experience",
           "title": "Experience",
           "description": "Where I worked, what I solved, and the results.",
           "hint": "Bowery, Denode, and more",
           "cta": "See experience"
         },
         {
-          "key": "projects",
+          "slug": "projects",
           "title": "Projects",
           "description": "Products, community, and design.",
           "hint": "Shaina, BeerJS, Potato Gifts",
           "cta": "See projects"
         },
         {
-          "key": "education",
+          "slug": "education",
           "title": "Education",
           "description": "My career, UX/UI, and languages.",
           "hint": "Software engineering, Acámica",
           "cta": "See education"
         },
         {
-          "key": "about",
+          "slug": "about",
           "title": "About me",
           "description": "How I work and what I do outside of code.",
           "hint": "Dance, photography, drawing",
@@ -78,11 +74,6 @@
         "title": "Computer Science Engineering",
         "institution": "National Defence University, Argentina",
         "period": "Bachelor's Degree - 2009–2016"
-      },
-      {
-        "title": "UX/UI Design",
-        "institution": "Acámica",
-        "period": "2018"
       }
     ]
   },
@@ -102,10 +93,8 @@
     "items": [
       {
         "role": "Senior React/Next.js Frontend Engineer",
-        "company": "Bowery",
         "period": "Mar 2026 – Present",
         "location": "Remote · Argentina",
-        "stack": "React, Next.js, TypeScript, Tailwind CSS, Storybook, Jest, React Testing Library, SCSS",
         "highlights": [
           "Own end-to-end frontend execution of new pages and major visual redesigns with React, Next.js, TypeScript, and Tailwind CSS.",
           "Build and expand a reusable component library and design system documented in Storybook.",
@@ -114,10 +103,8 @@
       },
       {
         "role": "Senior React Frontend Engineer",
-        "company": "Denode",
         "period": "Sep 2023 – Nov 2026",
         "location": "Remote",
-        "stack": "React, TypeScript, REST APIs, Azure, Jest, React Testing Library",
         "highlights": [
           "Architected the frontend of an internal logistics platform, cutting search and transfer times by ~40%.",
           "Standardized component patterns across multiple products, accelerating feature delivery by ~60%.",
@@ -126,10 +113,8 @@
       },
       {
         "role": "Senior React Frontend Engineer",
-        "company": "Foxbox Digital",
         "period": "Mar 2021 – Sep 2023",
         "location": "Remote",
-        "stack": "React, TypeScript, Redux Toolkit, Jest, React Testing Library",
         "highlights": [
           "Delivered healthcare flows with a strong accessibility focus, improving form completion by ~70%.",
           "Modularized Redux Toolkit state into feature-based slices, reducing feature delivery time by ~40%.",
@@ -138,10 +123,8 @@
       },
       {
         "role": "Frontend React/React Native Engineer",
-        "company": "Making Sense",
         "period": "Jan 2020 – Mar 2021",
         "location": "Remote",
-        "stack": "React, React Native, TypeScript, Storybook",
         "highlights": [
           "Built a shared design system in React and TypeScript with Storybook, cutting UI rework significantly.",
           "Implemented accessibility-first components for legal and loyalty products.",
@@ -150,10 +133,8 @@
       },
       {
         "role": "Frontend Engineer",
-        "company": "Darwoft",
         "period": "Oct 2018 – Jan 2020",
         "location": "Córdoba, Argentina",
-        "stack": "React, TypeScript, REST APIs",
         "highlights": [
           "Modernized university self-service and client platforms with React and TypeScript.",
           "Partnered with stakeholders to align UX with API constraints and legacy backends."
@@ -161,10 +142,8 @@
       },
       {
         "role": "Frontend Developer",
-        "company": "SmartFran",
         "period": "Feb 2017 – Sep 2018",
         "location": "Córdoba, Argentina",
-        "stack": "KnockoutJS, Sass, JavaScript",
         "highlights": [
           "Helped build Club Grido loyalty experiences across web and mobile viewports.",
           "Worked closely with product and external design on franchise and loyalty flows."
@@ -172,10 +151,8 @@
       },
       {
         "role": "Junior Frontend Developer",
-        "company": "SOOFT Technology",
         "period": "Nov 2015 – Jan 2017",
         "location": "Córdoba, Argentina",
-        "stack": "JavaScript, HTML, CSS",
         "highlights": [
           "Built and maintained client websites with JavaScript, HTML, and CSS.",
           "Contributed to public-sector and agriculture industry projects."
@@ -186,84 +163,142 @@
   "projects": {
     "title": "Projects",
     "description": "A mix of shipped products, experiments, and design work — development-first picks from my broader portfolio.",
+    "viewProject": "View project",
+    "breadcrumbProjects": "Projects",
+    "screenshotsHeading": "Screenshots",
+    "stackLabel": "Stack involved",
+    "visitLiveProject": "Visit live project",
+    "backToProjects": "Back to projects",
     "items": [
       {
-        "name": "Portfolio",
+        "slug": "portfolio-2026",
+        "title": "Portfolio 2026: Next.js rebuild",
         "type": "development",
-        "date": "Aug 2023",
-        "stack": "Next.js, Tailwind CSS, shadcn/ui",
+        "date": "Dec 2025",
         "summary": "Current portfolio built with Next.js and Tailwind CSS, with shadcn/ui components.",
-        "url": "https://github.com/nabigudi/portfolio-2026"
+        "story": [
+          "This site replaces my older React SPA with a focused Next.js app: bilingual routes, a clearer home layout, and case-study pages for projects.",
+          "I redesigned the narrative and layouts first, then used Cursor and AI-assisted workflows to ship faster while keeping copy, accessibility, and polish in my hands."
+        ],
+        "images": []
       },
       {
-        "name": "Shaina ChatBot",
+        "slug": "shaina-chatbot",
+        "title": "Shaina ChatBot: OpenAI in the browser",
         "type": "development",
         "date": "Jan 2024",
-        "stack": "Next.js, OpenAI",
         "summary": "Chatbot that uses OpenAI to answer questions in a focused web UI.",
-        "url": "https://github.com/nabigudi/shaina-ai-chat-app"
+        "story": [
+          "Shaina is a small experiment to wire OpenAI into a simple, focused chat UI — less about features, more about learning how to shape prompts and responses in a product-friendly way.",
+          "I built it with Next.js to practice app routing and keep the interface minimal so the conversation stays central."
+        ],
+        "images": [{ "alt": "Shaina ChatBot conversation interface" }]
       },
       {
-        "name": "Portfolio 2023",
+        "slug": "portfolio-2023",
+        "title": "Portfolio 2023: First React showcase",
         "type": "development",
         "date": "Aug 2023",
-        "stack": "React, Sass, TypeScript",
-        "summary": "My first portfolio built with React and Sass.",
-        "url": "https://github.com/nabigudi/portfolio"
+        "summary": "My first portfolio built with React and Sass. A place to collect jobs, projects, to show on interviews, and mix my design passion with the code I can do.",
+        "story": [
+          "My first dedicated portfolio in React — a place to collect jobs, projects, and contact details while I moved further into component-driven frontends.",
+          "It carried the animated, sidebar-driven layout I used for years and became the content source for this newer version."
+        ],
+        "images": []
       },
       {
-        "name": "SWAW",
+        "slug": "swaw",
+        "title": "SWAW: Star Wars Animated Worlds",
         "type": "development",
         "date": "Jan 2021",
-        "stack": "React, Sass",
         "summary": "Star Wars Animated Worlds — a planets wiki with rich visual sections.",
-        "url": "https://gitlab.com/nabi.gudi/swaw"
+        "story": [
+          "Star Wars Animated Worlds is a fan wiki for planets in the Star Wars universe — part learning project, part love letter to the franchise.",
+          "I wanted to practice React with a content-heavy site: animated sections, strong visuals, and readable planet detail pages without relying on a CMS.",
+          "It was a personal challenge to balance spectacle with navigation and to ship something complete enough to share."
+        ],
+        "images": [
+          { "alt": "SWAW planets section" },
+          { "alt": "SWAW planet detail section" }
+        ]
       },
       {
-        "name": "Potato Gifts",
+        "slug": "potato-gifts",
+        "title": "Potato Gifts: Loyalty challenge app",
         "type": "development",
         "date": "May 2019",
-        "stack": "React, Sass, Axios",
         "summary": "Customer loyalty challenge app where users redeem products with points.",
-        "url": "https://gitlab.com/nabi.gudi/potato-gifts"
+        "story": [
+          "Potato Gifts was a hiring challenge: build a customer loyalty flow where users earn potapoints and redeem products.",
+          "The brief asked for something catchy — the potato mascot became the hook while the UX had to stay clear for earning and redeeming.",
+          "It was also my push into React after working with other component models; learning the ecosystem by building end-to-end felt right."
+        ],
+        "images": [
+          { "alt": "Potato Gifts high-fidelity mockups" },
+          { "alt": "Potato Gifts web implementation" }
+        ]
       },
       {
-        "name": "Club Grido",
+        "slug": "club-grido",
+        "title": "Club Grido: Member loyalty platform",
         "type": "development",
         "date": "Nov 2019",
-        "stack": "KnockoutJS, Sass",
         "summary": "Loyalty platform for Grido — benefits, maps, and responsive member flows.",
-        "url": "https://www.clubgrido.com.ar/"
+        "story": [
+          "Club Grido is Grido’s membership and points platform — benefits, maps, and flows members use every day.",
+          "On the team I helped modernize a legacy frontend toward a component-based approach with Knockout and collaborated on UX for responsive sections.",
+          "This was real product work at scale, not a toy app: performance, consistency, and handoff with design mattered."
+        ],
+        "images": [
+          { "alt": "Club Grido benefits section" },
+          { "alt": "Club Grido map section" },
+          { "alt": "Club Grido slider section" },
+          { "alt": "Club Grido mobile prototypes" }
+        ]
       },
       {
-        "name": "Tanaloa",
+        "slug": "tanaloa",
+        "title": "Tanaloa: Safer roommate matching",
         "type": "web design",
         "date": "Jul 2019",
-        "stack": "Adobe XD, Illustrator",
         "summary": "App concept helping women find roommates in a safer, thoughtfully designed flow.",
-        "url": "https://www.behance.net/gallery/82915621/Tanaloa-Find-your-roomie-in-a-safe-and-fun-way"
+        "story": [
+          "Tanaloa is a concept app for women looking for roommates — vacation stays, moving out of home, or trying shared living in a safer environment.",
+          "I ran the full Design Thinking cycle: empathize, define, ideate, prototype, and test, with safety and trust as non-negotiable requirements.",
+          "The goal was something unique and useful for an audience that is often underserved in generic rental products."
+        ],
+        "images": [
+          { "alt": "Tanaloa promotional image" },
+          { "alt": "Tanaloa inspirational board" },
+          { "alt": "Tanaloa low-definition mockups" },
+          { "alt": "Tanaloa high-definition prototypes" },
+          { "alt": "Tanaloa prototype in context" }
+        ]
       },
       {
-        "name": "BeerJS Córdoba",
+        "slug": "beerjs-cordoba",
+        "title": "BeerJS Córdoba: Local chapter branding",
         "type": "branding",
         "date": "Apr 2020",
-        "stack": "Adobe XD, Illustrator",
         "summary": "Branding refresh for BeerJS Córdoba with a more local, personality-driven identity.",
-        "url": ""
+        "story": [
+          "BeerJS combines beer, JavaScript, and talks. I led a branding refresh for the Córdoba chapter so it felt closer to the local community.",
+          "The global BeerJS identity is simple; my job was to add personality without overpowering it — researching other chapters, then adapting visuals and merch for our audience."
+        ],
+        "images": [
+          { "alt": "BeerJS Córdoba brand slides" },
+          { "alt": "BeerJS Córdoba brand in use" },
+          { "alt": "BeerJS Córdoba event branding" },
+          { "alt": "BeerJS Córdoba slide deck" },
+          { "alt": "BeerJS Córdoba brief PDF" },
+          { "alt": "BeerJS Córdoba attendee name badge" }
+        ]
       }
-    ],
-    "viewProject": "View project"
+    ]
   },
   "contact": {
     "title": "Contact me",
     "intro": "I'm interested in freelance and contractor opportunities — especially ambitious or large projects. If you have another request or question, don't hesitate to reach out by email or on LinkedIn.",
-    "name": "Nabila Gudiño Ochoa",
-    "location": "Córdoba, Argentina",
-    "email": "nabi.gudi@gmail.com",
-    "linkedinLabel": "LinkedIn",
-    "linkedinUrl": "https://www.linkedin.com/in/nabila-gudino-ochoa/",
-    "githubLabel": "GitHub",
-    "githubUrl": "https://github.com/nabigudi",
     "emailCta": "Send email"
   }
 }
