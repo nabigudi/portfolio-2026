@@ -6,14 +6,15 @@ import {
   CardTitle,
 } from '@/components/ui/card'
 import { getLocale } from '../locales'
-import { PageHeading, PageShell } from '../page-shell'
+import { PageShell } from '@/components/layout/page-shell'
+import { PageTitle } from '@/components/layout/page-title'
 
 export default async function EducationPage() {
   const dict = await getLocale()
 
   return (
     <PageShell>
-      <PageHeading
+      <PageTitle
         title={dict.education.title}
         description={dict.education.description}
       />

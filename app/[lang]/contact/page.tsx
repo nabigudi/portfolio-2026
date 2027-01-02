@@ -4,14 +4,15 @@ import { GithubIcon } from "@/components/icons/github";
 import { LinkedinIcon } from "@/components/icons/linkedin";
 import { Link } from "@/components/ui/link";
 import { getLocale } from "../locales";
-import { PageHeading, PageShell } from "../page-shell";
+import { PageShell } from "@/components/layout/page-shell";
+import { PageTitle } from "@/components/layout/page-title";
 
 export default async function ContactPage() {
   const dict = await getLocale();
 
   return (
     <PageShell>
-      <PageHeading
+      <PageTitle
         title={dict.contact.title}
         description={dict.contact.intro}
       />

@@ -2,7 +2,7 @@
 
 import { usePathname, useRouter } from 'next/navigation'
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
-import type { Locale } from './locales'
+import type { Locale } from "@/app/[lang]/locales";
 
 type LocaleSwitchProps = {
   lang: Locale

@@ -8,7 +8,8 @@ import {
 import { lang } from 'next/root-params'
 import { Link } from '@/components/ui/link'
 import { getLocale } from '../locales'
-import { PageHeading, PageShell } from '../page-shell'
+import { PageShell } from '@/components/layout/page-shell'
+import { PageTitle } from '@/components/layout/page-title'
 
 export default async function ProjectsPage() {
   const dict = await getLocale()
@@ -16,7 +17,7 @@ export default async function ProjectsPage() {
 
   return (
     <PageShell>
-      <PageHeading
+      <PageTitle
         title={dict.projects.title}
         description={dict.projects.description}
       />

@@ -9,9 +9,9 @@ import { LinkedinIcon } from "@/components/icons/linkedin";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/components/ui/link";
 import { cn } from "cn";
-import type { Locale } from "./locales";
-import { LocaleSwitch } from "./locale-switch";
-import { ThemeSwitch } from "./theme-switch";
+import type { Locale } from "@/app/[lang]/locales";
+import { LocaleSwitch } from "@/components/layout/locale-switch";
+import { ThemeSwitch } from "@/components/layout/theme-switch";
 
 type NavKey = "home" | "about" | "experience" | "projects" | "contact";
 
@@ -201,7 +201,12 @@ export function SiteNav({
     if (!headerBar) return;
 
     const updateHeaderHeight = () => {
-      setHeaderHeight(headerBar.offsetHeight);
+      const height = headerBar.offsetHeight;
+      setHeaderHeight(height);
+      document.documentElement.style.setProperty(
+        "--site-header-height",
+        `${height}px`,
+      );
     };
 
     updateHeaderHeight();

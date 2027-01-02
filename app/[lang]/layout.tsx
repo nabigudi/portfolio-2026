@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
 import { notFound } from 'next/navigation'
 import { getLocaleDictionary, hasLocale, type Locale } from './locales'
-import { SiteNav } from './site-nav'
-import { ThemeProvider } from './theme-provider'
+import { SiteNav } from '@/components/layout/site-nav'
+import { ThemeProvider } from '@/components/layout/theme-provider'
 import '../globals.css'
 
 const geistSans = Geist({

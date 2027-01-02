@@ -5,6 +5,7 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
+  --site-header-height: 4.5rem;
   --radius: 0.625rem;
   --background: #f4f0ff;
   --foreground: #1e1035;
